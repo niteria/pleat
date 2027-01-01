@@ -1,0 +1,13 @@
+/target/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.log
+*.bak
+.env
+.env.*
+.DS_Store
+sessions/
+__pycache__/
+*.py[cod]

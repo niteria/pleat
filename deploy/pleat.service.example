@@ -1,0 +1,22 @@
+[Unit]
+Description=Pleat OpenAI-compatible proxy
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/pleat \
+  --host 127.0.0.1 \
+  --port 8123 \
+  --upstream http://127.0.0.1:8000/v1 \
+  --fold-trigger-tokens 32000 \
+  --hot-episodes 2 \
+  --hot-max-tokens 32000 \
+  --active-episode-max-tokens 40000 \
+  --tree-branch-factor 4 \
+  --recent-digests-count 6 \
+  --invariants-max-chars 8000
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

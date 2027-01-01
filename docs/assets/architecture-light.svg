@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 458" width="860" height="458" role="img" aria-label="Pleat Architecture: Continuous Hierarchical Folding, Verbatim Archive, and Native Memory Tools">
+  <defs>
+    <marker id="arr-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669" />
+    </marker>
+    <marker id="arr-info" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arr-warn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#d97706" />
+    </marker>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#59636e" />
+    </marker>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="1" y="1" width="858" height="456" rx="12" fill="#ffffff" stroke="#d8dee4" stroke-width="1.2" />
+
+  <!-- Card Header -->
+  <rect x="18" y="15" width="26" height="20" rx="5" fill="#eef1f4" stroke="#d8dee4" stroke-width="1" />
+  <text x="31" y="29" text-anchor="middle" fill="#24292f" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="11" font-weight="700">01</text>
+  <text x="54" y="29.5" fill="#1f2328" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="14" font-weight="700">Continuous Hierarchical Folding — Bounded Prefix, Verbatim Archive</text>
+
+  <rect x="652" y="15" width="190" height="20" rx="10" fill="#e6f7f1" stroke="#059669" stroke-width="1" />
+  <text x="747" y="28.5" text-anchor="middle" fill="#047857" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">APPEND-ONLY · O(LOG N) TREE</text>
+
+  <!-- ROW 1: Live Prompt Window (y=50..178) -->
+  <rect x="18" y="50" width="824" height="128" rx="9" fill="#f6f8fa" stroke="#2563eb" stroke-width="1.4" />
+  <text x="32" y="70" fill="#1d4ed8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="700" letter-spacing="0.06em">PROMPT WINDOW FORWARDED TO UPSTREAM (KV-CACHE-FRIENDLY · NO MUTATION OF PAST TURNS)</text>
+
+  <!-- Stable KV-cached prefix bracket -->
+  <rect x="30" y="80" width="548" height="84" rx="7" fill="#eef3ff" stroke="#1b4ed8" stroke-width="1.3" />
+  <text x="42" y="96" fill="#1d4ed8" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.5" font-weight="700">STABLE SYSTEM PREFIX &lt;pleat_memory&gt; (UPDATES ONLY ON FOLDS)</text>
+
+  <rect x="42" y="104" width="112" height="50" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.1" />
+  <text x="98" y="124" text-anchor="middle" fill="#1f2328" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="11" font-weight="700">PLAN.md</text>
+  <text x="98" y="142" text-anchor="middle" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.3">goals &amp; rules</text>
+
+  <rect x="162" y="104" width="136" height="50" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.1" />
+  <text x="230" y="124" text-anchor="middle" fill="#1f2328" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="11" font-weight="700">INVARIANTS.md</text>
+  <text x="230" y="142" text-anchor="middle" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.3">bounded facts</text>
+
+  <rect x="306" y="104" width="126" height="50" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.1" />
+  <text x="369" y="124" text-anchor="middle" fill="#1f2328" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="11" font-weight="700">Tree Overview</text>
+  <text x="369" y="142" text-anchor="middle" fill="#047857" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.3">k-ary O(log N)</text>
+
+  <rect x="440" y="104" width="126" height="50" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.1" />
+  <text x="503" y="124" text-anchor="middle" fill="#1f2328" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="11" font-weight="700">Recent Digests</text>
+  <text x="503" y="142" text-anchor="middle" fill="#047857" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.3">last 6 episodes</text>
+
+  <!-- Active episode box -->
+  <rect x="590" y="80" width="238" height="84" rx="7" fill="#fff9ee" stroke="#d97706" stroke-width="1.4" stroke-dasharray="5 3" />
+  <text x="602" y="96" fill="#b45309" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.5" font-weight="700">APPEND-ONLY ACTIVE WINDOW</text>
+  <text x="602" y="118" fill="#1f2328" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="12" font-weight="700">Hot + Active Episodes</text>
+  <text x="602" y="136" fill="#59636e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="10.6">Grows cleanly until fold trigger,</text>
+  <text x="602" y="152" fill="#b45309" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.5">then archives &amp; distills (no cliff)</text>
+
+  <!-- Fold arrow down -->
+  <path d="M 709 178 L 709 218" fill="none" stroke="#d97706" stroke-width="1.8" marker-end="url(#arr-warn)" />
+  <rect x="634" y="188" width="150" height="18" rx="9" fill="#fef3e2" stroke="#d97706" stroke-width="0.9" />
+  <text x="709" y="200.5" text-anchor="middle" fill="#b45309" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.1" font-weight="700">DISTILL @ 32K TRIGGER</text>
+
+  <!-- Inject arrow up -->
+  <path d="M 369 224 L 369 184" fill="none" stroke="#059669" stroke-width="1.8" marker-end="url(#arr-ok)" />
+  <rect x="292" y="188" width="154" height="18" rx="9" fill="#e6f7f1" stroke="#059669" stroke-width="0.9" />
+  <text x="369" y="200.5" text-anchor="middle" fill="#047857" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.1" font-weight="700">RENDERED INTO PREFIX</text>
+
+  <!-- ROW 2: Left = k-ary Tree + SQLite FTS5 (x=18..576, y=224..440) -->
+  <rect x="18" y="224" width="558" height="216" rx="9" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1.2" />
+  <text x="32" y="244" fill="#59636e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="700" letter-spacing="0.06em">K-ARY SUMMARY TREE &amp; VERBATIM SQLITE FTS5 ARCHIVE (DISK)</text>
+
+  <!-- L3 -->
+  <text x="32" y="274" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">L3</text>
+  <rect x="64" y="256" width="214" height="26" rx="6" fill="#e6f7f1" stroke="#059669" stroke-width="1.3" />
+  <text x="171" y="273" text-anchor="middle" fill="#047857" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10.2" font-weight="700">N3_0001 (EP 1–64)</text>
+  <rect x="292" y="256" width="214" height="26" rx="6" fill="#e6f7f1" stroke="#059669" stroke-width="1.3" />
+  <text x="399" y="273" text-anchor="middle" fill="#047857" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10.2" font-weight="700">N3_0002 (EP 65–128)</text>
+  <text x="518" y="273" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.5">k³</text>
+
+  <!-- Connectors L2 -> L3 -->
+  <line x1="118" y1="302" x2="152" y2="282" stroke="#9ca3af" stroke-width="1.1" />
+  <line x1="230" y1="302" x2="190" y2="282" stroke="#9ca3af" stroke-width="1.1" />
+  <line x1="342" y1="302" x2="380" y2="282" stroke="#9ca3af" stroke-width="1.1" />
+  <line x1="454" y1="302" x2="418" y2="282" stroke="#9ca3af" stroke-width="1.1" />
+
+  <!-- L2 -->
+  <text x="32" y="320" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">L2</text>
+  <rect x="64" y="302" width="104" height="24" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.1" />
+  <text x="116" y="318" text-anchor="middle" fill="#1d4ed8" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.6">N2_0001..02</text>
+  <rect x="176" y="302" width="104" height="24" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.1" />
+  <text x="228" y="318" text-anchor="middle" fill="#1d4ed8" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.6">N2_0003..04</text>
+  <rect x="288" y="302" width="104" height="24" rx="5" fill="#eef3ff" stroke="#2563eb" stroke-width="1.2" />
+  <text x="340" y="318" text-anchor="middle" fill="#1d4ed8" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.6">N2_0005..06</text>
+  <rect x="400" y="302" width="106" height="24" rx="5" fill="#eef3ff" stroke="#2563eb" stroke-width="1.2" />
+  <text x="453" y="318" text-anchor="middle" fill="#1d4ed8" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.6">N2_0007..08</text>
+  <text x="518" y="318" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.5">k²</text>
+
+  <!-- Connectors L1 -> L2 -->
+  <line x1="116" y1="344" x2="116" y2="326" stroke="#9ca3af" stroke-width="1.1" />
+  <line x1="228" y1="344" x2="228" y2="326" stroke="#9ca3af" stroke-width="1.1" />
+  <line x1="340" y1="344" x2="340" y2="326" stroke="#9ca3af" stroke-width="1.1" />
+  <line x1="453" y1="344" x2="453" y2="326" stroke="#9ca3af" stroke-width="1.1" />
+
+  <!-- L1 -->
+  <text x="32" y="361" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">L1</text>
+  <rect x="64" y="344" width="442" height="24" rx="5" fill="#ffffff" stroke="#d0d7de" stroke-width="1.1" />
+  <text x="285" y="360" text-anchor="middle" fill="#24292f" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.8">N1_0001 ··· N1_NNNN (k episodes per node · prefix-anchored)</text>
+  <text x="518" y="360" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.5">k¹</text>
+
+  <!-- RAW & Tombstones -->
+  <text x="32" y="407" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">RAW</text>
+  <rect x="64" y="384" width="228" height="40" rx="6" fill="#ffffff" stroke="#059669" stroke-width="1.2" />
+  <text x="178" y="401" text-anchor="middle" fill="#1f2328" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">EP_0001 … EP_NNNN.md</text>
+  <text x="178" y="417" text-anchor="middle" fill="#59636e" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="9.1">Verbatim SQLite FTS5 archive</text>
+
+  <rect x="302" y="384" width="260" height="40" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4 3" />
+  <text x="432" y="401" text-anchor="middle" fill="#b91c1c" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">Tombstoned Retractions</text>
+  <text x="432" y="417" text-anchor="middle" fill="#991b1b" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="9.4">Kept for audit, excluded from rollups</text>
+
+  <!-- ROW 2: Right = Memory Tools (x=590..842, y=224..440) -->
+  <rect x="590" y="224" width="252" height="216" rx="9" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1.2" />
+  <text x="604" y="244" fill="#59636e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="10.5" font-weight="700" letter-spacing="0.06em">NATIVE MEMORY TOOLS</text>
+
+  <rect x="604" y="256" width="224" height="37" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <text x="614" y="271" fill="#1d4ed8" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">pleat_search_episodes</text>
+  <text x="614" y="286" fill="#59636e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="9.8">Exact + FTS5 search over raw turns</text>
+
+  <rect x="604" y="299" width="224" height="37" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <text x="614" y="314" fill="#1d4ed8" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">pleat_read_episode</text>
+  <text x="614" y="329" fill="#59636e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="9.8">Paginated verbatim transcript reads</text>
+
+  <rect x="604" y="342" width="224" height="37" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+  <text x="614" y="357" fill="#047857" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">pleat_zoom_node</text>
+  <text x="614" y="372" fill="#59636e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="9.8">Expand L3 → L2 → L1 → episodes</text>
+
+  <rect x="604" y="385" width="224" height="39" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.1" />
+  <text x="614" y="400" fill="#b91c1c" font-family='"SF Mono", SFMono-Regular, ui-monospace, Menlo, Consolas, monospace' font-size="10" font-weight="700">pleat_update_memory</text>
+  <text x="614" y="415" fill="#59636e" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Helvetica, Arial, sans-serif' font-size="9.8">Edit PLAN/INVARIANTS or tombstone</text>
+
+  <!-- Connector arrow -->
+  <line x1="590" y1="332" x2="578" y2="332" stroke="#59636e" stroke-width="1.6" marker-end="url(#arr-muted)" />
+</svg>
